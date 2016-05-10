@@ -15,3 +15,6 @@ The sample Weather App was the starting point for this one as it uses the pebble
 The calculations for range and bearing and Lat/Lon to and from UTM are done on the phone using Pebblekit.js. The code for this is all collected from various public domain websites and references are in the javascript file.
 
 NOTE: this app would have to be modified to use it in another area as it has the magnetic deviation and first digit of the Easting and first two digits of the Northing hard coded (should be fairly easy to find in the javascript file).
+
+DISCLAIMER: This app contains open source software from a variety of places and should be considered experimental. If you use this or a derivative for navigation it is entirely at your own risk. I used it successfully for the 2016 Eco-Endurance Challenge but also had a Garmin GPS receiver and map and compass.
+
